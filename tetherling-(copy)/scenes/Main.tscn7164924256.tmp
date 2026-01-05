@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://e5sxdq43byvu"]
+
+[ext_resource type="PackedScene" uid="uid://i0yrphu5m3lu" path="res://scenes/player/player.tscn" id="1_elqb8"]
+
+[node name="Main" type="Node"]
+
+[node name="Player" parent="." instance=ExtResource("1_elqb8")]
+shoot_speed = null
+winch_speed = null
+swing_force = null
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(-538, 429, -526, -387, -434, -382, -436, 20, -403, 16, -395, -380, -194, -219, -191, -77, -46, -86, -40, -118, -161, -118, -161, -270, 286, -270, 147, 100, 165, 127, 311, -268, 449, -268, 436, 149, 343, 154, 345, 172, 462, 166, 460, 287, 688, 278, 628, -425, -657, -416, -621, 473)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(-629, 215, 627, 209, 639, 422, -672, 371)

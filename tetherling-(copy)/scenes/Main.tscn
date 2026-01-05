@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://e5sxdq43byvu"]
+
+[ext_resource type="PackedScene" uid="uid://i0yrphu5m3lu" path="res://scenes/player/player.tscn" id="1_elqb8"]
+
+[node name="Main" type="Node"]
+
+[node name="Player" parent="." instance=ExtResource("1_elqb8")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
+modulate = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-538, 429, -526, -387, -434, -382, -438, 8, -410, 26, -383, 0, -380, -372, -218, -220, -202, -45, -41, -44, -40, -111, -165, -112, -161, -270, 242, -268, 133, 71, 152, 102, 192, 84, 311, -268, 449, -268, 435, 121, 344, 137, 336, 156, 345, 172, 462, 166, 460, 287, 688, 278, 628, -425, -657, -416, -621, 473)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+modulate = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-629, 215, 627, 209, 639, 422, -672, 371)

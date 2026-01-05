@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://doe1mtgpclkgi"]
+
+[ext_resource type="Texture2D" uid="uid://c1xpb2r7qf5ct" path="res://assets/sprites/icon.svg" id="1_g4j6v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nsoa3"]
+
+[node name="RigidBody2D" type="RigidBody2D"]
+mass = 0.5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_nsoa3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-3.8146973e-06, -3.8146973e-06)
+scale = Vector2(0.15625, 0.15625)
+texture = ExtResource("1_g4j6v")

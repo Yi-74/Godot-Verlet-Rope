@@ -1,0 +1,49 @@
+[gd_scene load_steps=6 format=3 uid="uid://i0yrphu5m3lu"]
+
+[ext_resource type="Script" uid="uid://b84hsx5ai82tj" path="res://scenes/player/player.gd" id="1_dovo2"]
+[ext_resource type="Texture2D" uid="uid://2e5o6t0jqoik" path="res://assets/sprites/player.png" id="2_gmlin"]
+[ext_resource type="Script" uid="uid://bqg3e2kuseej0" path="res://scenes/player/VerletRope.gd" id="3_gmlin"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lvxji"]
+friction = 0.5
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p47bc"]
+radius = 15.0
+
+[node name="Player" type="RigidBody2D"]
+physics_material_override = SubResource("PhysicsMaterial_lvxji")
+gravity_scale = 1.5
+can_sleep = false
+continuous_cd = 1
+contact_monitor = true
+max_contacts_reported = 4
+linear_damp = 0.2
+script = ExtResource("1_dovo2")
+shoot_speed = null
+winch_speed = null
+swing_force = null
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-2.861023e-06, -2)
+scale = Vector2(0.5930657, 0.5930656)
+texture = ExtResource("2_gmlin")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_p47bc")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position_smoothing_enabled = true
+
+[node name="RopeLeft" type="Node2D" parent="."]
+script = ExtResource("3_gmlin")
+segment_length = null
+gravity = null
+friction = null
+stiffness = null
+
+[node name="RopeRight" type="Node2D" parent="."]
+script = ExtResource("3_gmlin")
+segment_length = null
+gravity = null
+friction = null
+stiffness = null
